@@ -35,6 +35,7 @@ SERVICES = (
     Service('derabona.club', 'https://derabona.club/', 'Guess the footballer from their club career', 'https://github.com/nelsongallardo/guess-the-player'),
     Service('cuiz-ai.com', 'https://cuiz-ai.com/', 'Turns your notes into quizzes and flashcards', None),
     Service('tubesoundquiz.com', 'https://tubesoundquiz.com/', 'Which Tube line sounds like this?', 'https://github.com/nelsongallardo/tube-quiz'),
+    Service('ledgi.app', 'https://www.ledgi.app/', 'Track your net worth, ISAs, and pensions', None),
 )
 
 
