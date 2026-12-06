@@ -13,11 +13,11 @@ Backend engineer at Spotify in London, originally from Corrientes, Argentina. Af
 
 | Service | What it is | Status | Response | Uptime (30 days) |
 |---|---|---|--:|--:|
-| [derabona.club](https://derabona.club/) | Guess the footballer from their club career · [code](https://github.com/nelsongallardo/guess-the-player) | 🟢&nbsp;Up | 279&nbsp;ms | 100.0% |
-| [cuiz-ai.com](https://cuiz-ai.com/) | Turns your notes into quizzes and flashcards | 🟢&nbsp;Up | 1,170&nbsp;ms | 100.0% |
-| [tubesoundquiz.com](https://tubesoundquiz.com/) | Which Tube line sounds like this? · [code](https://github.com/nelsongallardo/tube-quiz) | 🟢&nbsp;Up | 358&nbsp;ms | 100.0% |
+| [derabona.club](https://derabona.club/) | Guess the footballer from their club career · [code](https://github.com/nelsongallardo/guess-the-player) | 🟢&nbsp;Up | 310&nbsp;ms | 100.0% |
+| [cuiz-ai.com](https://cuiz-ai.com/) | Turns your notes into quizzes and flashcards | 🟢&nbsp;Up | 959&nbsp;ms | 100.0% |
+| [tubesoundquiz.com](https://tubesoundquiz.com/) | Which Tube line sounds like this? · [code](https://github.com/nelsongallardo/tube-quiz) | 🟢&nbsp;Up | 346&nbsp;ms | 100.0% |
 
-<sub>Checked hourly by a GitHub Action · last run 5 Dec 2026, 19:14 UTC · [how this page is built](https://github.com/nelsongallardo/nelsongallardo/blob/main/scripts/build.py)</sub>
+<sub>Checked hourly by a GitHub Action · last run 6 Dec 2026, 00:58 UTC · [how this page is built](https://github.com/nelsongallardo/nelsongallardo/blob/main/scripts/build.py)</sub>
 
 #### Other things I’ve built
 
