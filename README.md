@@ -13,12 +13,12 @@ Backend engineer at Spotify in London, originally from Corrientes, Argentina. Af
 
 | Service | What it is | Status | Response | Uptime (30 days) |
 |---|---|---|--:|--:|
-| [derabona.club](https://derabona.club/) | Guess the footballer from their club career · [code](https://github.com/nelsongallardo/guess-the-player) | 🟢&nbsp;Up | 189&nbsp;ms | 100.0% |
-| [cuiz-ai.com](https://cuiz-ai.com/) | Turns your notes into quizzes and flashcards | 🟢&nbsp;Up | 148&nbsp;ms | 100.0% |
-| [tubesoundquiz.com](https://tubesoundquiz.com/) | Which Tube line sounds like this? · [code](https://github.com/nelsongallardo/tube-quiz) | 🟢&nbsp;Up | 371&nbsp;ms | 100.0% |
-| [ledgi.app](https://www.ledgi.app/) | Track your net worth, ISAs, and pensions | 🟢&nbsp;Up | 352&nbsp;ms | tracking since 6 Dec |
+| [derabona.club](https://derabona.club/) | Guess the footballer from their club career · [code](https://github.com/nelsongallardo/guess-the-player) | 🟢&nbsp;Up | 578&nbsp;ms | 100.0% |
+| [cuiz-ai.com](https://cuiz-ai.com/) | Turns your notes into quizzes and flashcards | 🟢&nbsp;Up | 1,205&nbsp;ms | 100.0% |
+| [tubesoundquiz.com](https://tubesoundquiz.com/) | Which Tube line sounds like this? · [code](https://github.com/nelsongallardo/tube-quiz) | 🟢&nbsp;Up | 266&nbsp;ms | 100.0% |
+| [ledgi.app](https://www.ledgi.app/) | Track your net worth, ISAs, and pensions | 🟢&nbsp;Up | 402&nbsp;ms | tracking since 6 Dec |
 
-<sub>Checked hourly by a GitHub Action · last run 8 Dec 2026, 20:22 UTC · [how this page is built](https://github.com/nelsongallardo/nelsongallardo/blob/main/scripts/build.py)</sub>
+<sub>Checked hourly by a GitHub Action · last run 9 Dec 2026, 05:40 UTC · [how this page is built](https://github.com/nelsongallardo/nelsongallardo/blob/main/scripts/build.py)</sub>
 
 #### Other things I’ve built
 
